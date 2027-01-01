@@ -75,12 +75,12 @@ Desarrollador de software venezolano y estudiante residente en **Cartagena de In
 <img src="./assets/section-03.svg" alt="03 — Actividad en GitHub" width="100%" />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alemerida27&show_icons=true&hide_border=false&bg_color=142D24&title_color=D9F4E4&text_color=F6F3E9&icon_color=009E57&border_color=1F4336&border_radius=12&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub de alemerida27" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alemerida27&layout=compact&hide_border=false&bg_color=142D24&title_color=D9F4E4&text_color=F6F3E9&border_color=1F4336&border_radius=12&count_private=true" alt="Lenguajes principales de alemerida27" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=alemeridadev&show_icons=true&hide_border=false&bg_color=142D24&title_color=D9F4E4&text_color=F6F3E9&icon_color=009E57&border_color=1F4336&border_radius=12&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub de alemeridadev" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alemeridadev&layout=compact&hide_border=false&bg_color=142D24&title_color=D9F4E4&text_color=F6F3E9&border_color=1F4336&border_radius=12&count_private=true" alt="Lenguajes principales de alemeridadev" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=alemerida27&hide_border=false&background=142D24&border=1F4336&stroke=1F4336&ring=009E57&fire=B94732&currStreakNum=F6F3E9&sideNums=F6F3E9&currStreakLabel=D9F4E4&sideLabels=D9F4E4&dates=8AA89C&border_radius=12" alt="Racha de contribuciones de alemerida27" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=alemeridadev&hide_border=false&background=142D24&border=1F4336&stroke=1F4336&ring=009E57&fire=B94732&currStreakNum=F6F3E9&sideNums=F6F3E9&currStreakLabel=D9F4E4&sideLabels=D9F4E4&dates=8AA89C&border_radius=12" alt="Racha de contribuciones de alemeridadev" height="165" />
 </p>
 
 <br/>
