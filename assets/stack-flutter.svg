@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="104" viewBox="0 0 96 104" role="img" aria-label="Flutter">
+  <rect width="96" height="104" rx="12" fill="#142D24"/>
+  <rect x="0.5" y="0.5" width="95" height="103" rx="11.5" fill="none" stroke="#D9F4E4" stroke-opacity="0.18"/>
+  <circle cx="83" cy="13" r="3" fill="#009E57"/>
+  <g transform="translate(33, 24) scale(1.25)">
+    <path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z" fill="#F6F3E9"/>
+  </g>
+  <text x="48" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#D9F4E4">Flutter</text>
+</svg>

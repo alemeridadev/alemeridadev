@@ -2,6 +2,21 @@
   <title id="title">ALEMERIDA — Desarrollador Full Stack, IA e IoT</title>
   <desc id="desc">Banner principal de Alejandro Mérida (alemerida.dev), desarrollador de software en Cartagena de Indias, Colombia.</desc>
   <defs>
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 0.22; }
+        50% { opacity: 0.55; }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .pulse-ring { animation: pulseDot 2.8s ease-in-out infinite; }
+      .radar-spin { transform-origin: 835px 144px; animation: spinSlow 28s linear infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-ring, .radar-spin { animation: none; }
+      }
+    </style>
     <radialGradient id="glow" cx="82%" cy="18%" r="58%">
       <stop offset="0%" stop-color="#007A43" stop-opacity="0.34"/>
       <stop offset="55%" stop-color="#007A43" stop-opacity="0.08"/>
@@ -28,7 +43,7 @@
     <!-- Subtle editorial geometry on right -->
     <g opacity="0.16" stroke="#D9F4E4" fill="none" stroke-width="1.2">
       <circle cx="835" cy="144" r="80"/>
-      <circle cx="835" cy="144" r="56" stroke-dasharray="4 6"/>
+      <circle class="radar-spin" cx="835" cy="144" r="56" stroke-dasharray="4 6"/>
       <circle cx="835" cy="144" r="30" stroke="#009E57" stroke-opacity="0.9"/>
       <line x1="735" y1="144" x2="935" y2="144"/>
       <line x1="835" y1="58" x2="835" y2="226"/>
@@ -39,7 +54,7 @@
 
     <!-- Top status bar -->
     <circle cx="52" cy="40" r="5" fill="#009E57"/>
-    <circle cx="52" cy="40" r="9" fill="#009E57" opacity="0.22"/>
+    <circle class="pulse-ring" cx="52" cy="40" r="9.5" fill="#009E57"/>
     <text x="72" y="44" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#D9F4E4">ALEJANDRO MÉRIDA · DISPONIBLE PARA PROYECTOS</text>
     <rect x="782" y="26" width="134" height="26" rx="13" fill="#0E2019" stroke="#D9F4E4" stroke-opacity="0.22"/>
     <circle cx="798" cy="39" r="3.5" fill="#B94732"/>
