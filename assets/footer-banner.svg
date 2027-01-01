@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="106" viewBox="0 0 960 106" role="img" aria-label="Solo aprendes cuando practicas y mientras más practicas más aprendes — Carlos Mérida">
+  <rect width="960" height="106" rx="14" fill="#142D24"/>
+  <rect x="0.5" y="0.5" width="959" height="105" rx="13.5" fill="none" stroke="#D9F4E4" stroke-opacity="0.16"/>
+  <rect x="28" y="26" width="4" height="54" rx="2" fill="#B94732"/>
+  <text x="48" y="48" font-family="'Plus Jakarta Sans', 'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600" fill="#F6F3E9">“Solo aprendes cuando practicas y mientras más practicas más aprendes.”</text>
+  <text x="48" y="72" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" letter-spacing="1.2" fill="#D9F4E4" opacity="0.82">— CARLOS MÉRIDA</text>
+
+  <line x1="726" y1="26" x2="726" y2="80" stroke="#D9F4E4" stroke-opacity="0.18" stroke-width="1"/>
+  <text x="928" y="48" text-anchor="end" font-family="'Barlow Condensed', 'Oswald', 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="1.8" fill="#F6F3E9">ALEMERIDA.DEV</text>
+  <text x="928" y="72" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="2" fill="#D9F4E4" opacity="0.82">VENI, VIDI, VICI</text>
+</svg>

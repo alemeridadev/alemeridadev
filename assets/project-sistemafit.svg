@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="186" viewBox="0 0 468 186" role="img" aria-label="Sistema.fit">
+  <rect width="468" height="186" rx="14" fill="#142D24"/>
+  <rect x="0.5" y="0.5" width="467" height="185" rx="13.5" fill="none" stroke="#D9F4E4" stroke-opacity="0.18"/>
+  <rect x="0" y="20" width="4" height="44" rx="2" fill="#B94732"/>
+  <g opacity="0.15" stroke="#D9F4E4" fill="none" stroke-width="1.4"><rect x="374" y="28" width="54" height="96" rx="10"/><line x1="392" y1="36" x2="410" y2="36"/><path d="M384 92 L394 78 L402 84 L416 62" stroke="#B94732" stroke-width="2"/><circle cx="416" cy="62" r="3" fill="#B94732"/></g>
+
+  <circle cx="28" cy="31" r="4" fill="#B94732"/>
+  <text x="40" y="35" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#D9F4E4" opacity="0.9">02 · SAAS · MOBILE</text>
+
+  <text x="24" y="74" font-family="'Plus Jakarta Sans', 'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#F6F3E9">Sistema.fit</text>
+  <text x="24" y="102" font-family="'Plus Jakarta Sans', 'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#D9F4E4" opacity="0.88">Gestión integral para gimnasios y entrenadores,</text>
+  <text x="24" y="122" font-family="'Plus Jakarta Sans', 'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#D9F4E4" opacity="0.88">control multi-sede y app oficial en Google Play.</text>
+
+  <line x1="24" y1="142" x2="444" y2="142" stroke="#D9F4E4" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="24" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#D9F4E4" opacity="0.72">sistema.fit</text>
+  <text x="444" y="164" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#F6F3E9">VISITAR ↗</text>
+</svg>

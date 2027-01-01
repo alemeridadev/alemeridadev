@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="186" viewBox="0 0 468 186" role="img" aria-label="Tu Profe Virtual">
+  <rect width="468" height="186" rx="14" fill="#142D24"/>
+  <rect x="0.5" y="0.5" width="467" height="185" rx="13.5" fill="none" stroke="#D9F4E4" stroke-opacity="0.18"/>
+  <rect x="0" y="20" width="4" height="44" rx="2" fill="#009E57"/>
+  <g opacity="0.15" stroke="#D9F4E4" fill="none" stroke-width="1.4"><path d="M366 106 Q388 30 412 86 T440 44" stroke="#009E57" stroke-width="2"/><line x1="366" y1="106" x2="440" y2="106"/><line x1="366" y1="44" x2="366" y2="106"/></g>
+
+  <circle cx="28" cy="31" r="4" fill="#009E57"/>
+  <text x="40" y="35" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#D9F4E4" opacity="0.9">04 · EDTECH · WEB</text>
+
+  <text x="24" y="74" font-family="'Plus Jakarta Sans', 'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#F6F3E9">Tu Profe Virtual</text>
+  <text x="24" y="102" font-family="'Plus Jakarta Sans', 'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#D9F4E4" opacity="0.88">Plataforma interactiva de matemáticas con</text>
+  <text x="24" y="122" font-family="'Plus Jakarta Sans', 'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#D9F4E4" opacity="0.88">verificación algorítmica y progreso en vivo.</text>
+
+  <line x1="24" y1="142" x2="444" y2="142" stroke="#D9F4E4" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="24" y="164" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#D9F4E4" opacity="0.72">tuprofevirtual.com</text>
+  <text x="444" y="164" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#F6F3E9">VISITAR ↗</text>
+</svg>
