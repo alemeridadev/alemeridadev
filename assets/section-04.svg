@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="46" viewBox="0 0 960 46" role="img" aria-label="04 CONECTEMOS">
+  <rect width="960" height="46" rx="10" fill="#142D24"/>
+  <rect x="0.5" y="0.5" width="959" height="45" rx="9.5" fill="none" stroke="#D9F4E4" stroke-opacity="0.16"/>
+  <rect x="12" y="10" width="38" height="26" rx="6" fill="#B94732"/>
+  <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#F6F3E9">04</text>
+  <text x="64" y="28" font-family="'Barlow Condensed', 'Oswald', 'Arial Narrow', 'Liberation Sans Narrow', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="1.4" fill="#F6F3E9">CONECTEMOS</text>
+  <line x1="360" y1="23" x2="770" y2="23" stroke="#D9F4E4" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="942" y="27" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#D9F4E4" opacity="0.82">CARTAGENA · REMOTO</text>
+</svg>
